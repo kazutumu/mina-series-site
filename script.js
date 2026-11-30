@@ -10,11 +10,17 @@ const dailyBooks = [
   { label: "ミナの日常 第007巻", title: "ミナの日常：小道のゆっくりさん", cover: "nichijo-007.jpg", searchQuery: "ミナの日常 小道のゆっくりさん えくの", description: "湿った小道を横切るかたつむりに道をあけ、ゆっくり待つミナ。足もとで出会った、小さな通行人の物語。" },
   { label: "ミナの日常 第008巻", title: "ミナの日常：足もとの青い空", cover: "nichijo-008.jpg", searchQuery: "ミナの日常 足もとの青い空 えくの", description: "雨のあとの水たまりに映る青い空と白い雲。しずくに揺れる足もとの空を、ミナがそっと見つめる物語。" },
   { label: "ミナの日常 第009巻", title: "ミナの日常：ふたりで持つかご", cover: "nichijo-009.jpg", searchQuery: "ミナの日常 ふたりで持つかご えくの", description: "顔なじみのルカと、りんごのかごを一緒に運ぶミナ。歩幅と足音を合わせながら、おしゃべりを楽しむ帰り道。" },
-  { label: "ミナの日常 第010巻", title: "ミナの日常：風のとかし屋さん", cover: "nichijo-010.jpg", searchQuery: "ミナの日常 風のとかし屋さん えくの", description: "髪を整えるたび、ふわりと吹いてくる小道の風。気まぐれな風とのやりとりに、ミナが思わず笑う物語。" }
+  { label: "ミナの日常 第010巻", title: "ミナの日常：風のとかし屋さん", cover: "nichijo-010.jpg", searchQuery: "ミナの日常 風のとかし屋さん えくの", description: "髪を整えるたび、ふわりと吹いてくる小道の風。気まぐれな風とのやりとりに、ミナが思わず笑う物語。" },
+  { label: "ミナの日常 第011巻", title: "ミナの日常：葉っぱの小さな窓", cover: "nichijo-011.jpg", asin: "B0HSKTWK6Y", description: "落ち葉にあいた小さな穴から、空や白い花をのぞくミナ。葉っぱ一枚で、いつもの景色が少し変わります。" },
+  { label: "ミナの日常 第012巻", title: "ミナの日常：すれちがいの足ぶみ", cover: "nichijo-012.jpg", asin: "B0H2T3GFHR", description: "小道で出会ったミナとルカ。道を譲るたびに同じほうへ動いてしまい、朝のあいさつが少し長くなります。" }
 ];
 
 const dailySideBooks = [
   { label: "ミナの日常 外伝 第001巻", title: "ミナの日常 外伝：持ち手のあいだ", cover: "nichijo-side-001.jpg", searchQuery: "ミナの日常 外伝 持ち手のあいだ えくの", description: "日常第001〜010巻を振り返る別のまなざし。りんごのかごを主役に、持ち手に伝わる重さとぬくもり、ふたりの歩幅を描きます。" }
+];
+
+const moriLabBooks = [
+  { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", searchQuery: "保護担当のある一日 研究員 また無理してない", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" }
 ];
 
 const mainBooks = [
@@ -235,6 +241,13 @@ const sideBooks = [
     title: "ミナの絵本研究ノート 10",
     cover: "note-10.jpg",
     description: "91冊目から100冊目と外伝全10冊を読み、本編完結と、その先にも続く世界の時間を残した制作記録。"
+  },
+  {
+    label: "研究ノート 11",
+    title: "ミナの絵本研究ノート 11",
+    cover: "note-11.jpg",
+    asin: "B0HSKR3X49",
+    description: "『ミナの日常』第001〜010巻を読み返し、小さな発見が人との関係や暮らしの中でどう育っていくかをたどる研究ノート。"
   },
   {
     label: "森研マガジン 01",
@@ -473,6 +486,7 @@ renderBunkoBooks();
 renderBunkoBooks(dailyBooks, "#daily-grid");
 renderBunkoBooks(dailySideBooks, "#daily-side-grid");
 renderBunkoBooks(workBooks, "#work-grid");
+renderBunkoBooks(moriLabBooks, "#mori-lab-books-grid");
 renderSideBooks();
 setupFilters();
 setupSideFilters();
