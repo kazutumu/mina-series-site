@@ -20,7 +20,7 @@ const dailySideBooks = [
 ];
 
 const moriLabBooks = [
-  { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", searchQuery: "保護担当のある一日 研究員 また無理してない", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" }
+  { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", asin: "B0HMYVZXDG", amazonLabel: "Kindle版を見る", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" }
 ];
 
 const mainBooks = [
@@ -413,14 +413,14 @@ function renderBunkoBooks(books = bunkoBooks, selector = "#bunko-grid") {
 
   grid.innerHTML = books.map((book) => `
     <article class="bunko-card">
-      <a class="side-cover-link" href="${amazonSearchUrl(book)}" target="_blank" rel="noreferrer" aria-label="${book.title}をAmazonで見る">
+      <a class="side-cover-link" href="${amazonSearchUrl(book)}" target="_blank" rel="noreferrer" aria-label="${book.title}：${book.amazonLabel || "Amazonで見る"}">
         <img src="${coverPath}${book.cover}" alt="${book.title} 表紙" width="760" height="1216" loading="lazy">
       </a>
       <div>
         <p class="book-meta">${book.label}</p>
         <h3>${book.title}</h3>
         <p>${book.description}</p>
-        <a class="text-link" href="${amazonSearchUrl(book)}" target="_blank" rel="noreferrer">Amazonで見る</a>
+        <a class="text-link" href="${amazonSearchUrl(book)}" target="_blank" rel="noreferrer">${book.amazonLabel || "Amazonで見る"}</a>
       </div>
     </article>
   `).join("");
