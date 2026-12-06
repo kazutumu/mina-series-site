@@ -5,22 +5,24 @@ const dailyBooks = [
   { label: "ミナの日常 第002巻", title: "ミナの日常：ベンチの乾いたところ", cover: "nichijo-002.jpg", asin: "B0HNGVQ3K5", description: "雨あがりの帰り道、ミナが見つけたベンチの乾いた場所。小鳥と過ごす、ひと休みの物語。" },
   { label: "ミナの日常 第003巻", title: "ミナの日常：窓ぎわのひなた番", cover: "nichijo-003.jpg", asin: "B0HNH3FBNZ", description: "本を持ったミナと猫が、窓ぎわのひなたを半分こ。少しずつ動く光を追う、読書のひととき。" },
   { label: "ミナの日常 第004巻", title: "ミナの日常：落ち葉の待ち合わせ", cover: "nichijo-004.jpg", asin: "B0HP8WZJ3T", description: "石垣のそばに集まった色とりどりの落ち葉。風に動く葉っぱを見守る、森の小道の小さな出来事。" },
-  { label: "ミナの日常 第005巻", title: "ミナの日常：雨あがりの小さな音", cover: "nichijo-005.jpg", searchQuery: "ミナの日常 雨あがりの小さな音 えくの", description: "雨がやんだ森に残る、しずくの小さな音。耳をすませたミナが、葉っぱや枝先の気配を見つける第5巻。" },
-  { label: "ミナの日常 第006巻", title: "ミナの日常：草の実の乗客", cover: "nichijo-006.jpg", searchQuery: "ミナの日常 草の実の乗客 えくの", description: "スカートの裾に、いつの間にか乗っていた草の実。小さな乗客をそっと降ろす、帰り道の物語。" },
-  { label: "ミナの日常 第007巻", title: "ミナの日常：小道のゆっくりさん", cover: "nichijo-007.jpg", searchQuery: "ミナの日常 小道のゆっくりさん えくの", description: "湿った小道を横切るかたつむりに道をあけ、ゆっくり待つミナ。足もとで出会った、小さな通行人の物語。" },
-  { label: "ミナの日常 第008巻", title: "ミナの日常：足もとの青い空", cover: "nichijo-008.jpg", searchQuery: "ミナの日常 足もとの青い空 えくの", description: "雨のあとの水たまりに映る青い空と白い雲。しずくに揺れる足もとの空を、ミナがそっと見つめる物語。" },
-  { label: "ミナの日常 第009巻", title: "ミナの日常：ふたりで持つかご", cover: "nichijo-009.jpg", searchQuery: "ミナの日常 ふたりで持つかご えくの", description: "顔なじみのルカと、りんごのかごを一緒に運ぶミナ。歩幅と足音を合わせながら、おしゃべりを楽しむ帰り道。" },
-  { label: "ミナの日常 第010巻", title: "ミナの日常：風のとかし屋さん", cover: "nichijo-010.jpg", searchQuery: "ミナの日常 風のとかし屋さん えくの", description: "髪を整えるたび、ふわりと吹いてくる小道の風。気まぐれな風とのやりとりに、ミナが思わず笑う物語。" },
+  { label: "ミナの日常 第005巻", title: "ミナの日常：雨あがりの小さな音", cover: "nichijo-005.jpg", asin: "B0HP8N4Q9T", description: "雨がやんだ森に残る、しずくの小さな音。耳をすませたミナが、葉っぱや枝先の気配を見つける第5巻。" },
+  { label: "ミナの日常 第006巻", title: "ミナの日常：草の実の乗客", cover: "nichijo-006.jpg", asin: "B0HPZ3Z4HS", description: "スカートの裾に、いつの間にか乗っていた草の実。小さな乗客をそっと降ろす、帰り道の物語。" },
+  { label: "ミナの日常 第007巻", title: "ミナの日常：小道のゆっくりさん", cover: "nichijo-007.jpg", asin: "B0HPZBLJJX", description: "湿った小道を横切るかたつむりに道をあけ、ゆっくり待つミナ。足もとで出会った、小さな通行人の物語。" },
+  { label: "ミナの日常 第008巻", title: "ミナの日常：足もとの青い空", cover: "nichijo-008.jpg", asin: "B0HQVWMLFR", description: "雨のあとの水たまりに映る青い空と白い雲。しずくに揺れる足もとの空を、ミナがそっと見つめる物語。" },
+  { label: "ミナの日常 第009巻", title: "ミナの日常：ふたりで持つかご", cover: "nichijo-009.jpg", asin: "B0HQW774PG", description: "顔なじみのルカと、りんごのかごを一緒に運ぶミナ。歩幅と足音を合わせながら、おしゃべりを楽しむ帰り道。" },
+  { label: "ミナの日常 第010巻", title: "ミナの日常：風のとかし屋さん", cover: "nichijo-010.jpg", asin: "B0HRRLKP51", description: "髪を整えるたび、ふわりと吹いてくる小道の風。気まぐれな風とのやりとりに、ミナが思わず笑う物語。" },
   { label: "ミナの日常 第011巻", title: "ミナの日常：葉っぱの小さな窓", cover: "nichijo-011.jpg", asin: "B0HSKTWK6Y", description: "落ち葉にあいた小さな穴から、空や白い花をのぞくミナ。葉っぱ一枚で、いつもの景色が少し変わります。" },
-  { label: "ミナの日常 第012巻", title: "ミナの日常：すれちがいの足ぶみ", cover: "nichijo-012.jpg", asin: "B0H2T3GFHR", description: "小道で出会ったミナとルカ。道を譲るたびに同じほうへ動いてしまい、朝のあいさつが少し長くなります。" }
+  { label: "ミナの日常 第012巻", title: "ミナの日常：すれちがいの足ぶみ", cover: "nichijo-012.jpg", asin: "B0H2T3GFHR", description: "小道で出会ったミナとルカ。道を譲るたびに同じほうへ動いてしまい、朝のあいさつが少し長くなります。" },
+  { label: "ミナの日常 第013巻", title: "ミナの日常：どんぐりのかくれんぼ", cover: "nichijo-013.jpg", asin: "B0HTXGXL79", description: "森の小道で、どんぐりが落ち葉の中にころん。葉っぱを一枚ずつめくるミナが、小さな石やてんとうむしに出会います。" }
 ];
 
 const dailySideBooks = [
-  { label: "ミナの日常 外伝 第001巻", title: "ミナの日常 外伝：持ち手のあいだ", cover: "nichijo-side-001.jpg", searchQuery: "ミナの日常 外伝 持ち手のあいだ えくの", description: "日常第001〜010巻を振り返る別のまなざし。りんごのかごを主役に、持ち手に伝わる重さとぬくもり、ふたりの歩幅を描きます。" }
+  { label: "ミナの日常 外伝 第001巻", title: "ミナの日常 外伝：持ち手のあいだ", cover: "nichijo-side-001.jpg", asin: "B0HRR5BKCY", description: "日常第001〜010巻を振り返る別のまなざし。りんごのかごを主役に、持ち手に伝わる重さとぬくもり、ふたりの歩幅を描きます。" }
 ];
 
 const moriLabBooks = [
-  { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", asin: "B0HMYVZXDG", amazonLabel: "Kindle版を見る", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" }
+  { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", asin: "B0HMYVZXDG", amazonLabel: "Kindle版を見る", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" },
+  { label: "森研究所の漫画 第2巻", title: "保護担当のある一日：ベンチまでの寄り道", cover: "guardian-comic-02.jpg", asin: "B0HTXN6PBW", amazonLabel: "Kindle版を見る", description: "保護担当の一日を描く漫画の第2巻。ベンチまでの寄り道を描きます。" }
 ];
 
 const mainBooks = [
