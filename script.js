@@ -22,7 +22,7 @@ const dailySideBooks = [
 
 const moriLabBooks = [
   { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", asin: "B0HMYVZXDG", amazonLabel: "Kindle版を見る", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" },
-  { label: "森研究所の漫画 第2巻", title: "保護担当のある一日：ベンチまでの寄り道", cover: "guardian-comic-02.jpg", asin: "B0HTXN6PBW", amazonLabel: "Kindle版を見る", description: "保護担当の一日を描く漫画の第2巻。ベンチまでの寄り道を描きます。" }
+  { label: "森研究所の漫画 第2巻", title: "保護担当のある一日：ベンチまでの寄り道", cover: "guardian-comic-02-winter.jpg", asin: "B0HTXN6PBW", amazonLabel: "Kindle版を見る", description: "保護担当の一日を描く漫画の第2巻。ベンチまでの寄り道を描きます。" }
 ];
 
 const mainBooks = [
