@@ -14,17 +14,38 @@
       content="小さな気配を見つめる絵本と、成長したミナの長編を並べたミナシリーズの本棚です。"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://kazutumu.github.io/mina-series-site/nichijo-001.jpg" />
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0054980586385736"
-      crossorigin="anonymous"
-    ></script>
+    <meta property="og:image" content="https://mina.moriresearchlab.com/nichijo-001.jpg" />
+
     <link rel="stylesheet" href="styles.css?v=20261018-daily-001" />
     <link rel="stylesheet" href="bookshelf.css?v=20261028" />
-  <script src="mori-analytics.js" defer></script>
+
+<link rel="canonical" href="https://mina.moriresearchlab.com/">
+<noscript><meta http-equiv="refresh" content="0; url=https://mina.moriresearchlab.com/"></noscript>
+<script>
+(() => {
+  const target = "https://mina.moriresearchlab.com/" + location.search + location.hash;
+  const check = new Image();
+  let pending = true;
+  function stay() {
+    pending = false;
+    const message = document.getElementById('mina-move');
+    if (message) {
+      message.querySelector('a').href = target;
+      message.hidden = false;
+    }
+  }
+  document.addEventListener('DOMContentLoaded', () => { if (!pending) stay(); });
+  const timer = setTimeout(stay, 5000);
+  check.onerror = () => { clearTimeout(timer); stay(); };
+  check.onload = () => {
+    clearTimeout(timer);
+    if (pending) location.replace(target);
+  };
+  check.src = 'https://mina.moriresearchlab.com/entry-banners/mina-entry-banner-300x250.png';
+})();
+</script>
 </head>
-  <body>
+  <body><div id="mina-move" role="status" hidden style="padding:1em;background:#f8f5ec;color:#344e40;text-align:center">新サイトにつながらないため、旧ページを表示しています。 <a style="color:inherit;text-decoration:underline" href="https://mina.moriresearchlab.com/">新サイトを開く</a></div>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="ミナシリーズ トップへ">
         <span class="brand-mark">M</span>
