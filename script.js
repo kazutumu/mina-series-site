@@ -13,7 +13,9 @@ const dailyBooks = [
   { label: "ミナの日常 第010巻", title: "ミナの日常：風のとかし屋さん", cover: "nichijo-010.jpg", asin: "B0HRRLKP51", description: "髪を整えるたび、ふわりと吹いてくる小道の風。気まぐれな風とのやりとりに、ミナが思わず笑う物語。" },
   { label: "ミナの日常 第011巻", title: "ミナの日常：葉っぱの小さな窓", cover: "nichijo-011.jpg", asin: "B0HSKTWK6Y", description: "落ち葉にあいた小さな穴から、空や白い花をのぞくミナ。葉っぱ一枚で、いつもの景色が少し変わります。" },
   { label: "ミナの日常 第012巻", title: "ミナの日常：すれちがいの足ぶみ", cover: "nichijo-012.jpg", asin: "B0H2T3GFHR", description: "小道で出会ったミナとルカ。道を譲るたびに同じほうへ動いてしまい、朝のあいさつが少し長くなります。" },
-  { label: "ミナの日常 第013巻", title: "ミナの日常：どんぐりのかくれんぼ", cover: "nichijo-013.jpg", asin: "B0HTXGXL79", description: "森の小道で、どんぐりが落ち葉の中にころん。葉っぱを一枚ずつめくるミナが、小さな石やてんとうむしに出会います。" }
+  { label: "ミナの日常 第013巻", title: "ミナの日常：どんぐりのかくれんぼ", cover: "nichijo-013.jpg", asin: "B0HTXGXL79", description: "森の小道で、どんぐりが落ち葉の中にころん。葉っぱを一枚ずつめくるミナが、小さな石やてんとうむしに出会います。" },
+  { label: "ミナの日常 第014巻", title: "ミナの日常：小枝のりっぱなひげ", cover: "nichijo-014.jpg", asin: "B0HWZH7CH2", description: "道ばたの小枝をひげにして、ルカがすました顔でごあいさつ。ミナもまじめな顔でおじぎをしますが、ふたりはいつまで笑わずにいられるでしょう。" },
+  { label: "ミナの日常 第015巻", title: "ミナの日常：石ころのパン屋さん", cover: "nichijo-015.jpg", asin: "B0HTK7TBDY", description: "丸い石ころ、細長い石ころ。木かげでパン屋さんごっこを始めたミナの前で、丸いパンがころころと転がり出します。" }
 ];
 
 const dailySideBooks = [
@@ -22,7 +24,9 @@ const dailySideBooks = [
 
 const moriLabBooks = [
   { label: "森研究所の漫画 第1巻", title: "保護担当のある一日：研究員、また無理してない？", cover: "guardian-comic-01.jpg", asin: "B0HMYVZXDG", amazonLabel: "Kindle版を見る", description: "森研究所の研究員を見守る保護担当。その一日を描いた漫画の第1巻です。" },
-  { label: "森研究所の漫画 第2巻", title: "保護担当のある一日：ベンチまでの寄り道", cover: "guardian-comic-02-winter.jpg", asin: "B0HTXN6PBW", amazonLabel: "Kindle版を見る", description: "保護担当の一日を描く漫画の第2巻。ベンチまでの寄り道を描きます。" }
+  { label: "森研究所の漫画 第2巻", title: "保護担当のある一日：ベンチまでの寄り道", cover: "guardian-comic-02-winter.jpg", asin: "B0HTXN6PBW", amazonLabel: "Kindle版を見る", description: "保護担当の一日を描く漫画の第2巻。ベンチまでの寄り道を描きます。" },
+  { label: "森研究所の漫画 第3巻", title: "保護担当のある一日：窓を開ける理由", cover: "guardian-comic-03.jpg", asin: "B0HVX59ZGV", amazonLabel: "Kindle版を見る", description: "雪の朝、窓を開ける保護担当。冬の研究所で過ごす、何気ない日々を描いた第3巻。" },
+  { label: "森研究所の漫画 第4巻", title: "保護担当のある一日：贈り物です", cover: "guardian-comic-04.jpg", asin: "B0HVX85Z5D", amazonLabel: "Kindle版を見る", description: "春の花屋で選んだ淡いピンクのラナンキュラス。保護担当は、その一輪を誰に贈るのでしょう。" }
 ];
 
 const mainBooks = [
